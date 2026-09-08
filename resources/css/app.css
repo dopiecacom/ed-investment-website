@@ -2,8 +2,36 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Fraunces', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+
+    --color-navy: #0b1929;
+    --color-navy-deep: #0b1929;
+    --color-contact: #0d1f33;
+    --color-ink: #0b1929;
+    --color-brand: #00b8c4;
+    --color-brand-dark: #009aa5;
+    --color-ivory: #f5f4f1;
+    --color-slate: #8fa3b4;
+    --color-muted: #5a6a7a;
+    --color-cream: #f4f3ef;
+    --color-sand: #e8e6e1;
+    --color-surface: #eeecea;
+    --color-line: #d0cdc7;
+    --radius-card: 4px;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-navy font-sans text-ink antialiased;
+    }
 }
