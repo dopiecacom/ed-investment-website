@@ -41,7 +41,7 @@
                         stroke-linejoin="round"
                     />
                 </svg>
-                +48 000 000 000
+                +48 607 679 317
             </a>
         </nav>
 

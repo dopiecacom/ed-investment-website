@@ -34,13 +34,13 @@
               <dt class="sr-only">{{ $stat['label'] }}</dt>
               <dd>
                 <p
-                  class="font-sans text-[2.25rem] font-medium leading-none text-brand md:text-[2.5rem] lg:text-[2.75rem] 2xl:text-[3rem]">
+                  class="font-fraunces text-[2.25rem] font-medium leading-none text-brand md:text-[2.5rem] lg:text-[2.75rem] 2xl:text-[3rem]">
                   {{ $stat['value'] }}
                 </p>
 
-                                <p class="mt-2 text-sm text-slate md:text-[0.9375rem]">
-                                    {{ $stat['label'] }}
-                                </p>
+                <p class="mt-2 text-sm text-slate md:text-[0.9375rem]">
+                  {{ $stat['label'] }}
+                </p>
               </dd>
             </div>
           @endforeach
@@ -64,7 +64,7 @@
 
     <h2
       id="board-heading"
-      class="font-serif text-[1.875rem] leading-tight text-ink md:text-[2.25rem] lg:text-[2.75rem] 2xl:text-[3rem]"
+      class="font-serif leading-tight text-ink text-2xl"
     >
       Kierownictwo
     </h2>

@@ -16,7 +16,7 @@ class HomepageTest extends TestCase
         $response->assertSee('Inwestycje', false);
         $response->assertSee('Finanse', false);
         $response->assertSee('Nasze usługi', false);
-        $response->assertSee('+48 000 000 000', false);
+        $response->assertSee('+48 607 679 317', false);
     }
 
     public function test_homepage_renders_about_section(): void

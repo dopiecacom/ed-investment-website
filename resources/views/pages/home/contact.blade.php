@@ -3,7 +3,7 @@
         ['label' => 'Firma', 'value' => 'ED Investment Sp. z o.o.'],
         ['label' => 'Adres', 'value' => 'ul. Przykładowa 1, 00-001 Warszawa'],
         ['label' => 'E-mail', 'value' => 'info@ed-investment.pl', 'href' => 'mailto:info@ed-investment.pl'],
-        ['label' => 'Telefon', 'value' => '+48 000 000 000', 'href' => 'tel:+48000000000'],
+        ['label' => 'Telefon', 'value' => '+48 607 679 317', 'href' => 'tel:+48607679317'],
     ];
 @endphp
 

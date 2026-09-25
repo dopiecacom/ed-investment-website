@@ -65,7 +65,7 @@
 
     <button
         type="submit"
-        class="inline-flex w-full items-center justify-center rounded-card bg-brand px-6 py-3.5 text-[0.6875rem] font-semibold tracking-[0.14em] text-navy uppercase transition hover:bg-brand-dark disabled:opacity-60"
+        class="inline-flex w-full items-center justify-center rounded-card bg-brand px-6 py-3.5 text-[11px] hover:text-xs font-semibold tracking-[0.14em] text-navy hover:text-white uppercase transition hover:bg-brand-dark disabled:opacity-60 cursor-pointer"
         wire:loading.attr="disabled"
     >
         <span wire:loading.remove wire:target="send">Wyślij wiadomość</span>

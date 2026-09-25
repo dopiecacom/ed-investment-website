@@ -20,7 +20,7 @@
             <span class="block text-[clamp(1.75rem,5vw,2.75rem)] font-normal text-slate md:text-[2.75rem] lg:text-[3.25rem] 2xl:text-[3.75rem]">
                 Doradztwo
             </span>
-            <span class="mt-1 block text-[clamp(2.5rem,8vw,4.5rem)] font-bold text-ivory md:mt-1.5 md:text-[4.25rem] lg:text-[5rem] 2xl:text-[5.75rem]">
+            <span class="mt-1 block text-[clamp(2.5rem,8vw,4.5rem)] font-medium text-ivory md:mt-1.5 md:text-[4.25rem] lg:text-[5rem] 2xl:text-[5.75rem]">
                 Inwestycje
             </span>
             <span class="mt-1 block text-[clamp(2rem,6.5vw,3.5rem)] font-normal italic text-brand md:mt-1.5 md:text-[3.25rem] lg:text-[3.75rem] 2xl:text-[4.25rem]">
@@ -35,7 +35,7 @@
         <div class="mt-8 flex w-full max-w-[17.5rem] flex-col gap-3 md:mt-10 md:max-w-none md:w-auto md:flex-row md:gap-4">
             <a
                 href="#uslugi"
-                class="inline-flex items-center justify-center bg-brand px-7 py-3.5 text-[0.6875rem] font-semibold tracking-[0.14em] text-navy uppercase transition hover:bg-brand-dark md:min-w-[11.5rem] md:px-8 md:text-xs"
+                class="inline-flex items-center justify-center bg-brand px-7 py-3.5 text-[0.6875rem] font-semibold tracking-[0.14em] text-navy hover:text-white uppercase transition hover:bg-brand-dark md:min-w-[11.5rem] md:px-8 md:text-xs"
             >
                 Nasze usługi
             </a>
