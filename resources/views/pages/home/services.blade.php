@@ -39,15 +39,17 @@
   ];
 @endphp
 
-<section id="uslugi" class="relative overflow-hidden bg-navy text-ivory" aria-labelledby="services-heading">
-  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-    <div class="absolute inset-0 bg-navy"></div>
-    <div class="bg-soft-photo">
-      <img src="{{ asset('images/background.webp') }}" alt="">
-    </div>
+<section
+  id="uslugi"
+  class="relative isolate overflow-hidden text-ivory"
+  aria-labelledby="services-heading"
+>
+  <div class="absolute inset-0 bg-navy" aria-hidden="true"></div>
+  <div class="bg-soft-photo" aria-hidden="true">
+    <img src="{{ asset('images/background.webp') }}" alt="">
   </div>
 
-  <div class="site-container section-y relative">
+  <div class="site-container section-y relative z-10">
     <div class="max-w-2xl">
       <p class="mb-3 text-[0.6875rem] font-medium tracking-[0.22em] text-brand uppercase md:mb-4 md:text-xs">
         Usługi

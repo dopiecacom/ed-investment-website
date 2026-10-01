@@ -1,9 +1,11 @@
-<section class="relative flex min-h-dvh flex-col overflow-hidden text-ivory" aria-labelledby="hero-heading" data-hero>
-  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-    <div class="absolute inset-0 bg-navy"></div>
-    <div class="bg-soft-photo">
-      <img src="{{ asset('images/background.webp') }}" alt="">
-    </div>
+<section
+  class="relative isolate flex min-h-dvh flex-col overflow-hidden text-ivory"
+  aria-labelledby="hero-heading"
+  data-hero
+>
+  <div class="absolute inset-0 bg-navy" aria-hidden="true"></div>
+  <div class="bg-soft-photo" aria-hidden="true">
+    <img src="{{ asset('images/background.webp') }}" alt="">
   </div>
 
   <x-site-header/>
