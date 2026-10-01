@@ -39,7 +39,7 @@
 @endphp
 
 <section id="portfolio" class="bg-ivory" aria-labelledby="portfolio-heading">
-    <div class="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-20 lg:px-10 lg:py-24 2xl:max-w-[1320px] 2xl:py-28">
+    <div class="site-container section-y">
         <div class="max-w-xl">
             <p class="mb-3 text-[0.6875rem] font-medium tracking-[0.22em] text-brand uppercase md:mb-4 md:text-xs">
                 Portfolio

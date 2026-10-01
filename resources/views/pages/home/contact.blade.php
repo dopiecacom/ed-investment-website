@@ -8,7 +8,7 @@
 @endphp
 
 <section id="kontakt" class="bg-contact text-ivory" aria-labelledby="contact-heading">
-    <div class="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-20 lg:px-10 lg:py-24 2xl:max-w-[1320px] 2xl:py-28">
+    <div class="site-container section-y">
         <div class="grid gap-12 lg:grid-cols-2 lg:gap-16 xl:gap-24">
             <div>
                 <p class="mb-3 text-[0.6875rem] font-medium tracking-[0.22em] text-brand uppercase md:mb-4 md:text-xs">
@@ -17,9 +17,10 @@
 
                 <h2
                     id="contact-heading"
-                    class="max-w-[12ch] font-serif text-[1.875rem] leading-tight text-ivory md:text-[2.25rem] lg:text-[2.75rem] 2xl:text-[3.25rem]"
+                    class="font-serif text-[1.875rem] leading-[1.15] text-ivory md:text-[2.25rem] lg:text-[2.75rem] 2xl:text-[3.25rem]"
                 >
-                    Skontaktuj się z nami
+                    <span class="block">Skontaktuj się</span>
+                    <span class="block italic">z nami</span>
                 </h2>
 
                 <dl class="mt-10 space-y-6 md:mt-12">
@@ -28,7 +29,7 @@
                             <dt class="text-[0.6875rem] font-medium tracking-[0.18em] text-brand uppercase">
                                 {{ $detail['label'] }}
                             </dt>
-                            <dd class="mt-1.5 text-sm text-slate md:text-[0.9375rem]">
+                            <dd class="mt-1.5 text-sm text-muted md:text-[0.9375rem]">
                                 @if (! empty($detail['href']))
                                     <a href="{{ $detail['href'] }}" class="transition hover:text-ivory">
                                         {{ $detail['value'] }}

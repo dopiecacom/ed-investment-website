@@ -23,7 +23,20 @@
     --color-sand: #e8e6e1;
     --color-surface: #eeecea;
     --color-line: #d0cdc7;
+    --color-card-dark: #122638;
     --radius-card: 4px;
+    --container-site: 1400px;
+}
+
+@utility site-container {
+    margin-inline: auto;
+    width: 100%;
+    max-width: var(--container-site);
+    padding-inline: 1.25rem;
+}
+
+@utility section-y {
+    padding-block: 3.75rem;
 }
 
 @layer base {
@@ -34,4 +47,139 @@
     body {
         @apply bg-navy font-sans text-ink antialiased;
     }
+}
+
+@media (min-width: 48rem) {
+    .site-container {
+        padding-inline: 2rem;
+    }
+
+    .section-y {
+        padding-block: 5rem;
+    }
+}
+
+@media (min-width: 64rem) {
+    .site-container {
+        padding-inline: 2.5rem;
+    }
+
+    .section-y {
+        padding-block: 6.25rem;
+    }
+}
+
+@media (min-width: 96rem) {
+    .section-y {
+        padding-block: 7.5rem;
+    }
+}
+
+/* Primary filled button — text grows 14→16 without changing box size */
+.btn-brand {
+    @apply inline-flex items-center justify-center bg-brand px-7 py-3.5 text-navy uppercase transition-colors duration-300;
+}
+
+.btn-brand > span {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1;
+    transition: font-size 0.3s ease, color 0.3s ease;
+}
+
+.btn-brand:hover > span {
+    font-size: 16px;
+    color: #fff;
+}
+
+/* Ghost / outline button */
+.btn-ghost {
+    @apply inline-flex items-center justify-center border border-ivory/80 bg-transparent px-7 py-3.5 text-ivory uppercase transition-colors duration-300;
+}
+
+.btn-ghost > span {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1;
+    transition: font-size 0.3s ease, color 0.3s ease;
+}
+
+.btn-ghost:hover {
+    border-color: var(--color-brand);
+}
+
+.btn-ghost:hover > span {
+    font-size: 16px;
+    color: var(--color-brand);
+}
+
+/* Navbar links */
+.nav-link {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-ivory);
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-brand);
+    font-size: 16px;
+}
+
+.nav-link:active {
+    color: #fff;
+}
+
+/* Soft-light photo layer */
+.bg-soft-photo {
+    @apply pointer-events-none absolute inset-0;
+}
+
+.bg-soft-photo > img {
+    @apply absolute inset-0 size-full object-cover opacity-20 mix-blend-soft-light;
+}
+
+/* Reveal animations */
+.reveal-fade {
+    opacity: 0;
+    transition: opacity 0.7s ease;
+}
+
+.reveal-fade.is-visible {
+    opacity: 1;
+}
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(1.25rem);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-delay-1 {
+    transition-delay: 0.12s;
+}
+
+.reveal-delay-2 {
+    transition-delay: 0.24s;
+}
+
+.reveal-delay-3 {
+    transition-delay: 0.36s;
+}
+
+.reveal-delay-4 {
+    transition-delay: 0.48s;
+}
+
+.reveal-delay-5 {
+    transition-delay: 0.6s;
 }

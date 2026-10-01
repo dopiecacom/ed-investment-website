@@ -82,7 +82,8 @@ class HomepageTest extends TestCase
         $response = $this->get(route('home'));
 
         $response->assertOk();
-        $response->assertSee('Skontaktuj się z nami', false);
+        $response->assertSee('Skontaktuj się', false);
+        $response->assertSee('z nami', false);
         $response->assertSee('info@ed-investment.pl', false);
         $response->assertSee('Wyślij wiadomość', false);
         $response->assertSee('Designed by', false);

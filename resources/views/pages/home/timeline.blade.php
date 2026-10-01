@@ -51,23 +51,23 @@
   ];
 @endphp
 
-<section id="projekty" class="bg-surface" aria-labelledby="timeline-heading">
-  <div class="mx-auto max-w-[1200px] px-5 py-16 md:px-8 md:py-20 lg:px-10 lg:py-24 2xl:max-w-[1320px] 2xl:py-28">
+<section id="projekty" class="bg-sand" aria-labelledby="timeline-heading">
+  <div class="site-container section-y">
     <h2
       id="timeline-heading"
-      class="max-w-3xl font-serif text-[1.625rem] leading-tight text-ink md:text-[2rem] lg:text-[2.5rem] 2xl:text-[2.75rem]"
+      class="font-fraunces max-w-2xl font-serif text-[1.375rem] leading-tight text-ink md:text-[1.625rem] lg:text-[1.875rem] 2xl:text-2xl"
     >
       Wybrane zrealizowane projekty i transakcje
     </h2>
 
-    <ul class="mt-10 border-t border-line md:mt-12 lg:mt-14">
+    <ul class="mt-10 grid grid-cols-[max-content_minmax(0,1fr)] border-t border-line md:mt-12 lg:mt-14">
       @foreach ($milestones as $milestone)
-        <li class="grid grid-cols-[4.5rem_1fr] gap-4 border-b border-line py-5 md:grid-cols-[7.5rem_1fr] md:gap-8 md:py-6 lg:grid-cols-[9rem_1fr] lg:gap-12 lg:py-7">
-          <span class="shrink-0 text-sm font-semibold text-brand md:text-base text-right">
+        <li class="col-span-2 grid grid-cols-subgrid items-start gap-x-6 border-b border-line py-5 md:gap-x-10 md:py-6 lg:gap-x-12 lg:py-7">
+          <span class="text-right text-sm font-semibold tabular-nums text-brand md:text-sm">
             {{ $milestone['year'] }}
           </span>
 
-          <p class="text-sm leading-relaxed text-ink/85 md:text-[0.9375rem] md:leading-6 lg:text-base lg:leading-7">
+          <p class="text-sm leading-relaxed text-ink/85 md:text-[0.9375rem] md:leading-6 lg:text-sm lg:leading-7">
             {{ $milestone['description'] }}
           </p>
         </li>

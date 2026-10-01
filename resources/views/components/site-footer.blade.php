@@ -1,5 +1,5 @@
 <footer class="bg-navy">
-    <div class="mx-auto flex max-w-[1600px] flex-col gap-6 px-5 py-8 md:flex-row md:items-center md:justify-between md:gap-8 md:px-8 lg:px-10 lg:py-6 2xl:px-14">
+    <div class="site-container flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between md:gap-8 lg:py-6">
         <a href="{{ url('/') }}" class="group flex shrink-0 items-center gap-2.5" aria-label="ED Investment — strona główna">
             <span class="flex size-8 items-center justify-center bg-brand text-[0.8125rem] font-semibold lowercase leading-none text-ivory transition group-hover:bg-brand-dark">
                 ed
