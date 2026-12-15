@@ -84,7 +84,8 @@ class HomepageTest extends TestCase
         $response->assertOk();
         $response->assertSee('Skontaktuj się', false);
         $response->assertSee('z nami', false);
-        $response->assertSee('info@ed-investment.pl', false);
+        $response->assertSee('sekretariat@ed-investment.pl', false);
+        $response->assertSee('ul. Samuela Bogumiła Lindego 1c, 30-148 Kraków', false);
         $response->assertSee('Wyślij wiadomość', false);
         $response->assertSee('Designed by', false);
         $response->assertSee('Emsit.pl', false);

@@ -1,8 +1,8 @@
 @php
   $details = [
       ['label' => 'Firma', 'value' => 'ED Investment Sp. z o.o.'],
-      ['label' => 'Adres', 'value' => 'ul. Przykładowa 1, 00-001 Warszawa'],
-      ['label' => 'E-mail', 'value' => 'info@ed-investment.pl', 'href' => 'mailto:info@ed-investment.pl'],
+      ['label' => 'Adres', 'value' => 'ul. Samuela Bogumiła Lindego 1c, 30-148 Kraków'],
+      ['label' => 'E-mail', 'value' => 'sekretariat@ed-investment.pl', 'href' => 'mailto:sekretariat@ed-investment.pl'],
       ['label' => 'Telefon', 'value' => '+48 607 679 317', 'href' => 'tel:+48607679317'],
   ];
 @endphp

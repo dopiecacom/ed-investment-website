@@ -77,7 +77,7 @@
         alt="Damian Gorzawski"
         width="120"
         height="120"
-        class="size-26 shrink-0 border-2 border-brand object-cover md:size-28 lg:size-30"
+        class="size-26 shrink-0 border-2 border-brand object-cover object-top md:size-28 lg:size-30"
         loading="lazy"
       >
 

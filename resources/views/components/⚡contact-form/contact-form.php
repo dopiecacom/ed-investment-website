@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+use App\Mail\ContactFormSubmitted;
+use Illuminate\Support\Facades\Mail;
 use Livewire\Component;
 
 new class extends Component
@@ -15,7 +17,7 @@ new class extends Component
     {
         $this->sent = false;
 
-        $this->validate(
+        $validated = $this->validate(
             [
                 'name'    => ['required', 'string', 'max:255'],
                 'email'   => ['required', 'email', 'max:255'],
@@ -29,7 +31,20 @@ new class extends Component
             ],
         );
 
-        // Hook up mail/notification delivery later.
+        $recipient = config('mail.contact_to');
+
+        if (!is_string($recipient) || $recipient === '') {
+            $this->addError('message', 'Nie udało się wysłać wiadomości. Spróbuj ponownie później.');
+
+            return;
+        }
+
+        Mail::to($recipient)->send(new ContactFormSubmitted(
+            name: $validated['name'],
+            email: $validated['email'],
+            messageBody: $validated['message'],
+        ));
+
         $this->reset(['name', 'email', 'message']);
         $this->sent = true;
     }

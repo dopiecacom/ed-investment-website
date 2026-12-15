@@ -2,6 +2,8 @@
 
 namespace Tests\Feature;
 
+use App\Mail\ContactFormSubmitted;
+use Illuminate\Support\Facades\Mail;
 use Livewire\Livewire;
 use Tests\TestCase;
 
@@ -32,6 +34,10 @@ class ContactFormTest extends TestCase
 
     public function test_contact_form_can_be_submitted(): void
     {
+        config(['mail.contact_to' => 'sekretariat@ed-investment.pl']);
+
+        Mail::fake();
+
         Livewire::test('contact-form')
             ->set('name', 'Jan Kowalski')
             ->set('email', 'jan@example.com')
@@ -43,5 +49,14 @@ class ContactFormTest extends TestCase
             ->assertSet('email', '')
             ->assertSet('message', '')
             ->assertSee('Dziękujemy', false);
+
+        Mail::assertSent(ContactFormSubmitted::class, function (ContactFormSubmitted $mail): bool {
+            return $mail->hasTo('sekretariat@ed-investment.pl')
+                && $mail->name === 'Jan Kowalski'
+                && $mail->email === 'jan@example.com'
+                && $mail->messageBody === 'Chciałbym omówić współpracę.';
+        });
+
+        Mail::assertNothingQueued();
     }
 }
